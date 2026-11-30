@@ -2,7 +2,7 @@
 
 Questions or a problem? Write to us. A person reads every message.
 
-Contact email: added shortly
+Contact email: twweissert@outlook.com
 
 ## My progress
 
@@ -14,7 +14,7 @@ Contact email: added shortly
 
 ## Practice
 
-**A move in a line looks wrong.** Send us the opening and the move. Every line is checked against real games, but mistakes can slip through, and we fix them quickly.
+**A move in a line looks wrong.** Tap Report a problem in the app. It fills in where you were, and you can read and edit the message before you send it. Or send us the opening and the move. Every line is checked against real games, but mistakes can slip through, and we fix them quickly.
 
 **The daily reminder doesn't show up.** Open your phone's Settings, find the app, and check that notifications are allowed. Then turn the reminder on again in the app's Settings.
 
