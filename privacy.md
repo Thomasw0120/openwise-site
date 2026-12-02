@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: November 29, 2026*
+*Last updated: December 2, 2026*
 
 Openwise: Chess Openings is a chess opening trainer made by Thomas Weissert. This policy explains what happens to your information when you use the app. The short version: **we don't collect any.**
 
@@ -13,7 +13,7 @@ The app saves a few things so it can remember where you left off:
 - the openings you picked, and any names or notes you gave your lines
 - your settings (for example, whether explanations are shown)
 
-All of this is stored **only on your phone**. It never leaves your device. We can't see it, and nobody else can either.
+All of this is stored **only on your phone**. It stays on your phone. We can't see it.
 
 ## What we don't do
 
@@ -22,31 +22,25 @@ All of this is stored **only on your phone**. It never leaves your device. We ca
 - **No ads.**
 - **No crash reports** or technical data about your phone are sent to us.
 - **No sharing or selling.** We have no data, so there's nothing to share or sell.
-- **No internet needed to practice.** The only times the app goes online are described in the next two sections.
-
-## Check my games
-
-If you save a username for Check my games, the app asks Lichess for your public games using the username you type. Unless you turn it off in Settings, the app does this by itself at most once a day when you open it, but only if you have saved a username. That request goes straight from your phone to Lichess and is covered by [Lichess's privacy policy](https://lichess.org/privacy). We never see it. Like any website, Lichess sees your phone's internet address when the app asks.
-
-The games are compared with your openings on your phone. The username and the results of the last check stay on your phone only, and you can clear the username at any time.
+- **No internet needed to practice.** The app goes online only for the purchase of Pro (described below) and when you open a link in your browser.
 
 ## Pro subscription
 
-If you subscribe to Pro, the purchase is handled by Apple through your Apple account. We never see your name, your payment details or your Apple account. The app only learns from your phone whether Pro is on.
+If you subscribe to Pro, the purchase is handled by Apple through your Apple Account. We never see your name, your payment details or your Apple Account. The app only learns from your phone whether Pro is on.
 
 ## Report a problem
 
-"Report a problem" opens your mail app (or the share sheet) with a message you can read and edit before you send it. The message holds the opening, the position, the last move, the explanation shown, the app and content version, and your note if you add one. It never holds your name, email, device details, progress or purchases. We receive it only if you send it.
+"Report a problem" opens your mail app (or the share sheet) with a message you can read and edit before you send it. The message holds the opening, the position, the last move, the explanation shown, the app and content version, and your note if you add one. The message adds no name, device details, progress or purchases. You send it yourself, so the email shows your address as the sender, like any email. We receive it only if you send it. We keep report emails only as long as needed to answer and fix the problem, and delete one when you ask: write to the contact email below.
 
 ## Deleting your data
 
 To delete everything the app has saved, delete the app from your phone. You can also reset a single opening's progress inside the app.
 
-If you back up your iPhone to iCloud or a computer, the app's saved progress may be part of that backup, the same as for other apps. That backup is handled by Apple under your own Apple account, not by us.
+If you back up your iPhone to iCloud or a computer, the app's saved progress may be part of that backup, the same as for other apps. That backup is handled by Apple under your own Apple Account, not by us.
 
 The app can also make a backup file of your progress, but only when you tap Export backup, and it goes only where you choose to send or save it. The optional daily reminder is set up on your phone only; nothing is sent to a server.
 
-Typing a Lichess username is optional, and you can clear it at any time. If you have a question about your data, write to the contact email below.
+If you have a question about your data, write to the contact email below.
 
 ## Children
 
