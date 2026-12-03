@@ -28,4 +28,4 @@ Contact email: twweissert@outlook.com
 
 ## Privacy
 
-The app collects nothing about you. If you use Check my games, it asks Lichess for your public games. The full policy is on the [privacy page](privacy).
+The app collects nothing about you. The full policy is on the [privacy page](privacy).
